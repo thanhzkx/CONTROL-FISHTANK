@@ -32,6 +32,7 @@ The project integrates embedded firmware, automatic and manual operating modes, 
 
 ![System Architecture](assets/images/system-architecture.jpg)
 
+
 ## Hardware Design
 
 ### Schematic
@@ -41,6 +42,37 @@ The project integrates embedded firmware, automatic and manual operating modes, 
 ### PCB Layout
 
 ![PCB Layout](assets/images/pcb-layout.jpg)
+
+### PCB Assembly
+
+<p align="center">
+  <img src="assets/images/pcb-assembly.jpg" width="400">
+</p>
+
+## Implementation Results
+
+![Implementation Results](assets/images/result.jpg)
+
+## Hardware Design
+
+### Schematic
+
+![Schematic](assets/images/schematic.jpg)
+
+### PCB Layout
+
+![PCB Layout](assets/images/pcb-layout.jpg)
+
+### PCB Assembly
+
+<p align="center">
+  <img src="assets/images/pcb-assembly.jpg" width="400">
+</p>
+
+## Implementation Results
+
+![Implementation Results](assets/images/result.jpg)
+
 
 ## Implementation Results
 
