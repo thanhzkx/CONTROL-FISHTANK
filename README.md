@@ -15,24 +15,25 @@
 
 ## Overview
 
-An ESP32-based aquarium monitoring and control system featuring temperature sensing, LCD visualization, and relay-based control.
+An ESP32-based aquarium monitoring and control system featuring water temperature sensing, LCD visualization, and relay-based actuator control.
 
-The project integrates embedded firmware, automatic and manual operating modes, circuit schematic design, and custom PCB development.
+The project combines embedded firmware development, automatic and manual control, circuit design, PCB fabrication, and hardware assembly.
 
 ## Key Features
 
 - Water temperature monitoring using DS18B20
-- Real-time LCD display
-- Relay-based actuator control
+- Real-time LCD visualization
 - Automatic and manual operating modes
+- Push-button user interface
+- Relay-based actuator control
+- LED status indication
 - ESP-IDF firmware development
-- Custom schematic and PCB design
+- Custom PCB design and assembly
 
 ## System Architecture
 
 ![System Architecture](assets/images/system-architecture.jpg)
 
-
 ## Hardware Design
 
 ### Schematic
@@ -46,37 +47,16 @@ The project integrates embedded firmware, automatic and manual operating modes, 
 ### PCB Assembly
 
 <p align="center">
-  <img src="assets/images/pcb-assembly.jpg" width="400">
+  <img src="assets/images/pcb-assembly.jpg" width="450">
 </p>
 
+The custom PCB integrates an ESP32 mounting interface, push buttons, status LEDs, a relay switching circuit, and peripheral connectors.
+
 ## Implementation Results
-
-![Implementation Results](assets/images/result.jpg)
-
-## Hardware Design
-
-### Schematic
-
-![Schematic](assets/images/schematic.jpg)
-
-### PCB Layout
-
-![PCB Layout](assets/images/pcb-layout.jpg)
-
-### PCB Assembly
 
 <p align="center">
-  <img src="assets/images/pcb-assembly.jpg" width="400">
+  <img src="assets/images/result.jpg" width="650">
 </p>
-
-## Implementation Results
-
-![Implementation Results](assets/images/result.jpg)
-
-
-## Implementation Results
-
-![Implementation Results](assets/images/result.jpg)
 
 ## Hardware Components
 
@@ -86,6 +66,9 @@ The project integrates embedded firmware, automatic and manual operating modes, 
 | DS18B20 | Water temperature measurement |
 | LCD | Local information display |
 | Relay | Actuator switching |
+| Push Buttons | User input and mode selection |
+| LEDs | System status indication |
+| Custom PCB | Hardware integration |
 
 ## Operating Modes
 
@@ -94,11 +77,21 @@ The project integrates embedded firmware, automatic and manual operating modes, 
 | AUTO | Automatic control based on system conditions |
 | MANUAL | Manual actuator control |
 
+## User Interface
+
+| Button | Function |
+| :--- | :--- |
+| MODE | Mode selection |
+| AUTO/MAN | Automatic and manual mode selection |
+| MENU | Menu navigation |
+| UP | Upward adjustment |
+| DOWN | Downward adjustment |
+
 ## Tools
 
 | Technology | Purpose |
 | :--- | :--- |
-| ESP-IDF | Firmware development |
+| ESP-IDF | Embedded firmware development |
 | C | Embedded programming |
 | Altium Designer | Schematic and PCB design |
 | CMake | Build configuration |
