@@ -1,0 +1,19 @@
+# ESP-IDF
+build/
+managed_components/
+sdkconfig.old
+
+# Altium Designer
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+*.PrjPcbVariants
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+~$*
+Thumbs.db
+.DS_Store
